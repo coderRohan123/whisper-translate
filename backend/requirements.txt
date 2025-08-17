@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+git+https://github.com/openai/whisper.git
+pydub
+ffmpeg-python
+python-multipart
+numpy
+whisper-cpp-python
+faster-whisper
+vosk
+googletrans==4.0.0rc1
+transformers
+sentencepiece
